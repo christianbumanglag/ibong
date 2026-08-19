@@ -1,0 +1,8 @@
+Members section update (v5)
+- Verified member questions against Canva pages 9–15.
+- Every member page now shows exactly 2 questions.
+- Laroco, Godwin uses the first 2 questions from Canva page 13 to keep the requirement at exactly two.
+- Split questions into minimalist Question 01 / Question 02 cards.
+- Refined group member card grid, spacing, portrait crop, box proportions, and responsive behavior.
+- Updated card labels to show “2 questions · Canva XX”.
+- Improved portrait fallback behavior if a Canva-rendered image cannot load.

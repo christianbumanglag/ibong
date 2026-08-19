@@ -1,0 +1,8 @@
+AI × CS 2046 — Group Members refresh v9
+
+Updates:
+- Replaced Arcano, Dominique Arielle's member image with the new uploaded profile image.
+- Kept the clearer local images for Christian, James Dela Cruz, Kerel James, Godwin Laroco, Elijah Malvar, and Joshan Matalang.
+- Reworked the Group Members overview into a cleaner full-stack style card grid so all members are visible in one section.
+- Added clearer portrait boxes with consistent image sizing and better object-fit cropping.
+- Kept each member tab/detail page intact while improving the overview structure.

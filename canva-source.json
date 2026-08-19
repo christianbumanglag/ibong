@@ -1,0 +1,82 @@
+{
+  "canva_url": "https://www.canva.com/design/DAHSdk-BcfI/up1bBIpw1fPcTZu5KRLiVQ/edit",
+  "design_id": "DAHSdk-BcfI",
+  "title": "AI × Computer Science 2046: Ibong Adarna Challenge",
+  "page_count": 16,
+  "primary_questions": [
+    "How will Computer Science help solve future problems and improve people’s lives by 2046?",
+    "What kind of jobs will Computer Science graduates get in 2046, and are entry-level programming jobs still done by humans?",
+    "What new skills or specialized competencies must future professionals master to stay relevant alongside highly intelligent AI systems?"
+  ],
+  "desired": {
+    "title": "Humans and AI work together to create better Computer Science jobs.",
+    "items": [
+      "Programmers use AI to help write code.",
+      "AI helps with simple and repetitive tasks.",
+      "Humans make important decisions and solve problems.",
+      "New jobs in AI and cybersecurity will grow.",
+      "Computer Science careers can become higher-paying."
+    ],
+    "main_idea": "AI helps programmers, but humans are still needed."
+  },
+  "undesired": {
+    "title": "AI replaces many entry-level programmers, making it difficult for new graduates to enter the industry.",
+    "main_idea": "AI can reduce beginner programming jobs, so Computer Science graduates may need stronger and more advanced skills to find work."
+  },
+  "expected": {
+    "description": "AI handles simple tasks, while Computer Science graduates focus on advanced and important work.",
+    "main_idea": "AI will probably do the basic work, while Computer Science graduates will probably handle more complex and important work."
+  },
+  "theme": "The Future of Computer Science — AI × Human Intelligence",
+  "group_members": [
+    {
+      "name": "Arcano, Dominique Arielle",
+      "initials": "DA",
+      "page": 9,
+      "q1": "What kind of jobs will CS graduates get in 2046, and are entry-level programming jobs still done by humans?",
+      "q2": "Will artificial intelligence replace computer science programmers in 2046?"
+    },
+    {
+      "name": "Bumanglag, Christian",
+      "initials": "CB",
+      "page": 10,
+      "q1": "What responsibilities will computer science professionals have as technology becomes more advanced in the next 20 years?",
+      "q2": "How can future technologies be developed while still protecting privacy, security, and human values?"
+    },
+    {
+      "name": "Dela Cruz, James Ryan",
+      "initials": "JD",
+      "page": 11,
+      "q1": "What emerging careers or professional opportunities could be available to Computer Science graduates in 2045 that are not currently present today?",
+      "q2": "How is Computer Science expected to develop and change by 2045?"
+    },
+    {
+      "name": "Kerel James",
+      "initials": "KJ",
+      "page": 12,
+      "q1": "Will computer scientists be in high demand in the Philippines like in other countries 20 years from now?",
+      "q2": "Will their salaries be sufficient compared to the past 20 years?"
+    },
+    {
+      "name": "Laroco, Godwin",
+      "initials": "GL",
+      "page": 13,
+      "q1": "How will artificial intelligence change the way Computer Science graduates adapt to its nature by 2046?",
+      "q2": "What new careers or opportunities might Computer Science graduates have in 2046 that do not exist today?"
+    },
+    {
+      "name": "Malvar, Elijah",
+      "initials": "EM",
+      "page": 14,
+      "q1": "Is Computer Science still a relevant course?",
+      "q2": "Did AI help or hurt the field of Computer Science?"
+    },
+    {
+      "name": "Matalang, Joshan",
+      "initials": "JM",
+      "page": 15,
+      "q1": "Will human intuition, ethics, and creativity remain essential in our field, or will autonomous AI systems completely automate decision-making?",
+      "q2": "What new skills or specialized competencies must future professionals master to stay relevant alongside highly intelligent AI systems?"
+    }
+  ]
+}

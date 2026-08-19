@@ -1,0 +1,10 @@
+GROUP MEMBERS REWORK v6
+
+- Rebuilt Group Members into wide profile/question cards.
+- Each of the 7 members displays exactly 2 questions taken from the Canva member pages.
+- Rebuilt individual member pages with a single consistent profile + two-question layout.
+- Added restrained glass, glow, hover, focus, and image zoom effects.
+- Replaced invented member-section labels with Canva-derived wording such as AI × CS 2046 and The Future of Computer Science — AI × Human Intelligence.
+- Updated document title and hero description to match Canva source wording.
+- Kept responsive layouts for desktop, tablet, and mobile.
+- Portrait areas retain Canva page render imagery when available and fall back to clean initials if a temporary Canva render URL expires.

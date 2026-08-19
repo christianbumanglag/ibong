@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 420" fill="none">
+<path d="M210 24C103 84 51 191 52 362" stroke="url(#g)" stroke-width="4" stroke-linecap="round"/>
+<path d="M183 61c-45 13-77 41-99 86m72-57c-39 19-65 45-83 78m62-46c-33 19-55 43-70 71m53-40c-27 19-45 41-58 66m44-31c-22 17-38 38-48 61m37-27c-18 16-30 34-39 54m31-22c-14 13-25 29-32 47" stroke="url(#g)" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+<defs><linearGradient id="g" x1="40" y1="360" x2="210" y2="24" gradientUnits="userSpaceOnUse"><stop stop-color="#D73720"/><stop offset=".55" stop-color="#FF791A"/><stop offset="1" stop-color="#FFD466"/></linearGradient></defs>
+</svg>

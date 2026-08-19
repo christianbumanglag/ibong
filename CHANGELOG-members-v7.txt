@@ -1,0 +1,9 @@
+Group Members v7
+
+- Changed the Group Members overview to a fixed two-column left/right desktop layout.
+- Enlarged profile cards and portraits for better visibility.
+- Centered the seventh card at half-width to keep the two-column composition balanced.
+- Preserved exactly two Canva-based questions for every member.
+- Updated all member images to request 1920x1080, 2560x1440, and 3840x2160 Canva renders via srcset.
+- Improved image crop, contrast, sharpness, and non-stretched rendering.
+- Kept a single-column responsive layout for tablets/phones.

@@ -1,0 +1,19 @@
+AI × CS 2046 — Group Members refresh v8
+
+Updates:
+- Replaced member images with the clearer local photos provided by the user for:
+  * Christian Bumanglag
+  * James Dela Cruz
+  * Kerel James
+  * Godwin Laroco
+  * Elijah Malvar
+  * Joshan Matalang
+- Kept Arcano, Dominique Arielle image unchanged because no new replacement image was provided.
+- Switched these portraits from expiring Canva thumbnail URLs to local project assets.
+- Improved portrait rendering using object-fit cover and per-member focus positioning.
+- Added richer UI/UX styling:
+  * enhanced gradient/glass cards
+  * subtle grid/orb backgrounds
+  * deeper shadows and hover polish
+  * improved detail-page visual treatment
+  * refined CTA styling for Canva links

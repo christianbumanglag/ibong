@@ -1,0 +1,7 @@
+AI × CS 2046 — Group Members centered structure v11
+
+- Kept the exact Canva title: GROUP MEMBERS.
+- Centered the title, eyebrow, description, and visual accent.
+- Reworked the desktop member grid to an 8-track system so the last row of 3 members is perfectly centered.
+- Added balanced responsive behavior for 3-column, 2-column, and 1-column layouts.
+- Preserved all member cards, images, questions, and working detail-page links.

@@ -1,0 +1,12 @@
+AI × CS 2046 — Responsive hardening v10
+
+- Hardened every page/section for desktop, laptop, tablet, phone, and landscape phone layouts.
+- Preserved full-screen presentation behavior on large screens.
+- Allowed content-heavy sections to grow vertically on smaller/shorter screens to prevent clipping.
+- Moved navigation into a scroll-safe mobile/tablet menu earlier at laptop widths to prevent collisions.
+- Added safe-area support for notches/home indicators.
+- Improved member overview scaling from 4/3/2/1 columns depending on available space.
+- Improved member detail pages with responsive portrait and stacked question layouts.
+- Tuned Questions, Selected, Desired, Undesired, Expected, Hero, and Closing pages for small screens.
+- Added orientation and very-short-screen rules.
+- Added menu close behavior on resize, orientation change, Escape, and outside click.
